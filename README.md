@@ -1,16 +1,72 @@
-# React + Vite
+# 🌐 InfoHub App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and elegant **React + Vite** web application built by **Pavan Katari** as part of an assignment project.  
+This app combines three key utilities — **Weather Forecast**, **Currency Converter**, and **Motivational Quotes** — all within one clean, minimal interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🔗 [**View Deployed App on Vercel**](https://infohub-etfyr03ky-pavans-projects-bd44ffcf.vercel.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧩 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🌦️ Weather
+- Get live weather data using the **wttr.in API** (no API key needed).
+- Displays temperature, weather description, and an emoji-based icon.
+- Handles invalid city names and network errors gracefully.
+
+### 💱 Currency Converter
+- Convert between currencies (USD, INR, EUR, GBP).
+- Uses **Frankfurter API** for real-time exchange rates.
+- Displays conversion result in a clean format.
+
+### 💬 Quotes
+- Generates random motivational quotes locally (no API dependency).
+- “New Quote” button instantly shows another quote.
+- Avoids repeating the same quote and hides “unknown” authors.
+
+---
+
+## 🧠 Tech Stack
+- **Frontend:** React (Vite)
+- **Styling:** Pure CSS
+- **APIs Used:**  
+  - [wttr.in](https://wttr.in) (Weather)  
+  - [Frankfurter.app](https://www.frankfurter.app/) (Currency Conversion)
+- **Deployment:** Vercel
+
+---
+
+## ⚙️ How to Run the Project Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/pavankatari16/infohub-app.git
+
+# Go to the client folder
+cd infohub-app/client
+
+# Install dependencies
+npm install
+
+# Run the app
+npm run dev
+
+InfoHub-Challenge/
+│
+├── client/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── components/
+│   │   │   ├── Weather.jsx
+│   │   │   ├── Converter.jsx
+│   │   │   └── Quote.jsx
+│   │   └── main.jsx
+│   └── index.html
+│
+├── package.json
+└── README.md
